@@ -21,8 +21,8 @@ i am Dhiren or you could call me Dhir or brah
 
 <div align="center">
   
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=brah4729&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=brah4729&layout=compact&langs_count=8&theme=algolia" />
+  <img height="180em" src="https://github-readme-stats-five-kappa-59.vercel.app//api?username=brah4729&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats-five-kappa-59.vercel.app//api/top-langs/?username=brah4729&layout=compact&langs_count=8&theme=algolia" />
 </p>
 </div>
 <div align="center">
