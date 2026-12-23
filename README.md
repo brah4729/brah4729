@@ -1,12 +1,6 @@
 Hi there 👋
+You could call me Dhiren 
 
-i am Dhiren or you could call me Dhir or brah 
-- a developer that focused in ai/ml and fullstack development
-- current interst : low level, NLP and fullstack 
-- want to learn : ts, nextjs , keras, and kubernetes 
-- How to reach me: you could dm me on discord or email me
-- Pronouns: He/him
-  ---
 
 ## 🛠️ Languages & Tools
 
